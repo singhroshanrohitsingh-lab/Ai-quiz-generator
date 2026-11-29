@@ -1,6 +1,6 @@
 require('dotenv').config();
-const fs = require('fs');
 const path = require('path');
+const fs = require('fs');
 const express = require('express');
 const cors = require('cors');
 const multer = require('multer');
@@ -8,9 +8,7 @@ const { extractTextFromFile } = require('./services/fileParser');
 const { generateQuiz } = require('./services/llmService');
 
 const app = express();
-const PORT = Number(process.env.PORT) || 4000;
 
-// CORS Configuration
 app.use(cors({
     origin: "https://ai-quiz-generator-zeta-lime.vercel.app",
     credentials: true
@@ -91,6 +89,4 @@ app.use((err, _req, res, _next) => {
   return res.status(500).json({ error: err.message || 'Unexpected server error.' });
 });
 
-app.listen(PORT, () => {
-  console.log(`AI Quiz Generator server running on http://localhost:${PORT}`);
-});
+module.exports = app;
