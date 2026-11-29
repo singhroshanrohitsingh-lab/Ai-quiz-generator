@@ -86,6 +86,6 @@ app.use((err, _req, res, _next) => {
   return res.status(500).json({ error: err.message || 'Unexpected server error.' });
 });
 
-app.listen(PORT, () => {
-  console.log(`AI Quiz Generator server running on http://localhost:${PORT}`);
+app.listen(3000, () => {
+  console.log(`AI Quiz Generator server running on http://localhost:${3000}`);
 });

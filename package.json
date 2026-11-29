@@ -10,6 +10,7 @@
     "start": "npm --prefix server start"
   },
   "dependencies": {
-    "concurrently": "^9.1.0"
+    "concurrently": "^9.1.0",
+    "nodemon": "^3.1.14"
   }
 }
